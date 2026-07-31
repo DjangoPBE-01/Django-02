@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About student</title>
+</head>
+<body>
+    
+    {% for student in students %}
+        <h3>{{student.first_name}}</h3>
+        <h3>{{student.last_name}}</h3>
+        <h3>{{student.age}}</h3>
+        <h3>{{student.degree}}</h3>
+        <h3>{{student.birthday}}</h3>
+        <h3>{{student.is_active}}</h3>
+
+        <hr>
+    {% endfor %}
+
+        <h2>{{count_students}}</h2>
+        <h2>{{first.first_name}}</h2>
+        <h2>{{last.first_name}}</h2>
+    
+</body>
+</html>

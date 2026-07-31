@@ -1,6 +1,6 @@
 from django.shortcuts import render
 import random
-
+from .models import Student
 # Create your views here.
 
 def homeview(request):
@@ -14,3 +14,4 @@ def randomson(request):
         "text": "Salom Jamshidbek 😎"
     }
     return render (request, template_name="random.html", context = context)
+
